@@ -1,0 +1,106 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# PyTorch
+*.pth
+*.pt
+checkpoints/
+checkpoint_*.pth
+# But keep the best models
+!best_*.pth
+
+# Dataset (too large for git)
+cancer/HAM10000_images_part_1/
+cancer/HAM10000_images_part_2/
+cancer/*.jpg
+cancer/*.jpeg
+cancer/*.png
+# Keep metadata CSV
+!cancer/*.csv
+
+# Old/backup files
+old*/
+backup*/
+temp*/
+*.bak
+*.old
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+*.out
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Model outputs
+outputs/
+results/
+figures/
+# Keep any important result figures
+!figures/important_*.png
+
+# Data
+*.csv.gz
+*.pkl
+*.pickle
+
+# Miscellaneous
+.env
+.cache/
