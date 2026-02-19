@@ -14,11 +14,11 @@ This project investigates **multimodal deep learning approaches** for automated 
 
 ### Key Findings
 
-- 🔬 **Systematic ablation study** comparing 3 fusion architectures
-- 📊 **Marginal metadata contribution**: Clinical features add only ~2-3% improvement
-- 🖼️ **Images are dominant**: Dermoscopic images provide primary diagnostic signal
-- ⚠️ **Complexity-performance trade-off**: Attention fusion adds complexity without significant gains
-- 💡 **Clinical insight**: Focus resources on image quality rather than extensive metadata
+- **Systematic ablation study** comparing 3 fusion architectures
+- **Marginal metadata contribution**: Clinical features add only ~2-3% improvement
+- **Images are dominant**: Dermoscopic images provide primary diagnostic signal
+- **Complexity-performance trade-off**: Attention fusion adds complexity without significant gains
+- **Clinical insight**: Focus resources on image quality rather than extensive metadata
 
 **Research Contribution**: Demonstrates that multimodal fusion effectiveness is task-dependent. For skin lesion classification, high-quality imaging is more critical than extensive patient history collection.
 
